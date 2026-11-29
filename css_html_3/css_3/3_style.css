@@ -10,7 +10,7 @@
     background-color: rgb(235, 24, 122);
 }
 
-#body{
+/* #body{
     height: 80vh;
     width: 100%;
 
@@ -20,7 +20,7 @@
     height: 10vh;
     width: 100%;
     background-color: aquamarine;
-}
+} */
 
 #Sign{
     flex-shrink: 0;
