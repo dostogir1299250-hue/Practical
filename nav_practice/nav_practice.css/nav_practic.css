@@ -1,0 +1,38 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#head{
+    height:10vh;
+    width: 100%;
+    display: flex;
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    background-color: chartreuse;
+}
+#logo{
+    flex-shrink: 0;
+}
+
+#logo img{
+    height: 50px;
+    width: 60px;
+    display: block;
+
+    border-radius: 50spxs;
+    
+
+}
+ul{
+    /* text-align: center; */
+    list-style: none;
+    margin-left: auto;
+    display: flex;
+    margin: 10px 10px;
+
+
+}
