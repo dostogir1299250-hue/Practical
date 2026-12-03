@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#parent{
+    height: 100vh;
+    width: 10%;
+    float: left;
+    background-color: darkgrey;
+}
+#child{
+    width: 90%;
+    height: 100vh;
+    background-color: lightblue;
+    float: right;
+}
+ul li{
+    padding: 10px;
+}
+ul li a{
+    text-decoration: none;
+}
+ul li a:hover{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px;
+    border-radius: 20%;
+}
+iframe{
+    height: 100vh;
+    width: 100%;
+    background-color: bisque;
+}
